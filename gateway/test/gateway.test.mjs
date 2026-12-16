@@ -149,3 +149,33 @@ test("whole-wallet reads bound and deduplicate address lists", () => {
   ])
     assert.throws(() => validateRequest({ method: "utxos", params: [values] }));
 });
+
+test("gateway forwards network identity unchanged for client-side pinning", async () => {
+  const replies = {
+    getinfo: `{"result":{"network":"test","chain_id":"${"a".repeat(64)}","genesis":"${"b".repeat(64)}","height":9007199254740993},"error":null}`,
+    getblock: `{"result":{"id":"${"b".repeat(64)}"},"error":null}`,
+  };
+  const server = createGateway({
+    rpcUrl: "http://node",
+    rpcToken: "test-only-token",
+    fetchNode: async (_url, options) =>
+      new Response(replies[JSON.parse(options.body).method]),
+  });
+  await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
+  try {
+    for (const [method, params] of [["getinfo", []], ["getblock", [0]]]) {
+      const response = await fetch(
+        `http://127.0.0.1:${server.address().port}/wallet-api/v1/rpc`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ method, params }),
+        },
+      );
+      assert.equal(response.status, 200);
+      assert.equal(await response.text(), replies[method]);
+    }
+  } finally {
+    await new Promise((resolve) => server.close(resolve));
+  }
+});

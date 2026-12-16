@@ -250,3 +250,33 @@ async fn snapshot_keeps_eight_decimal_precision_and_separates_immature_coins() {
     );
     worker.join().unwrap();
 }
+
+#[tokio::test]
+async fn verifies_new_identity_fields_without_breaking_legacy_nodes() {
+    let net = Network::test();
+    let block = json!({"id":hex::encode(requant_consensus::block::genesis(&net).id(&net))});
+    let old = json!({"network":"test","height":10,"tip":"01".repeat(32),"peers":2});
+    let mut new = old.clone();
+    new["chain_id"] = json!(hex::encode(net.chain_id));
+    new["genesis"] = block["id"].clone();
+    for status in [old, new.clone()] {
+        let (node, worker) = fixture(vec![("getinfo", status), ("getblock", block.clone())]);
+        assert!(node.info().await.is_ok());
+        worker.join().unwrap();
+    }
+    for field in ["chain_id", "genesis"] {
+        for value in [
+            json!(null),
+            json!(false),
+            json!(10),
+            json!(""),
+            json!("ab".repeat(32)),
+        ] {
+            let mut bad = new.clone();
+            bad[field] = value;
+            let (node, worker) = fixture(vec![("getinfo", bad), ("getblock", block.clone())]);
+            assert!(node.info().await.is_err(), "accepted conflicting {field}");
+            worker.join().unwrap();
+        }
+    }
+}

@@ -1,6 +1,6 @@
 # Wallet feature coverage
 
-GUI 0.5.2 pins Requant node 0.17.0 / wallet 0.10.0 (`845d0e9`). Web, Windows, macOS, Linux, Android and the extension full workspace share the same local core and UI. Public testnet only.
+The portable wallet 0.10.0 baseline is `845d0e9`, with selected security and network/HD backports described in [network compatibility](NETWORK_COMPATIBILITY.md). Web, Windows, macOS, Linux, Android and the extension full workspace share the same local core and UI. Public testnet only.
 
 | Core wallet operation | All wallet interfaces |
 | --- | --- |

@@ -1,0 +1,45 @@
+
+> requant-wallet-app@0.5.3 test
+> node --test test/*.test.mjs gateway/test/*.test.mjs
+
+✔ gateway permits only bounded wallet operations (1.267833ms)
+✔ source transaction batches preserve original integer bytes (31.080833ms)
+✔ gateway preserves uint64 bytes and blocks mutations before reaching the node (11.892208ms)
+✔ broadcast is rate-limited and secrets are never exposed in node errors (24.544459ms)
+✔ whole-wallet reads bound and deduplicate address lists (0.395084ms)
+✔ gateway forwards network identity unchanged for client-side pinning (6.034583ms)
+✔ protocol gateway accepts only bounded public operations and known Nile contracts (1.8025ms)
+✔ protocol relay separates node credentials, refuses redirects and preserves exact response bytes (34.911417ms)
+✔ RQT formatting preserves atom precision above Number.MAX_SAFE_INTEGER (1.12ms)
+✔ amount validation rejects exponent, signs, excess precision and overflow (0.388708ms)
+✔ Android preparation protects the activity before first frame and fails closed on template changes (117.796625ms)
+✔ backup reader handles short reads and always closes its selected file (1.129334ms)
+✔ backup reader stops after 4097 bytes and rejects malformed encoding (1.2425ms)
+✔ browser package uses freshly compiled WASM with default Cargo target (825.850334ms)
+✔ browser package uses freshly compiled WASM with custom Cargo target (539.860792ms)
+✔ connection rejects credentials, missing capabilities, wrong paths and insecure remote hosts (1.002667ms)
+✔ review binds the visible origin, request nonce, network, purpose and expiry (0.167083ms)
+✔ relay carries only public approvals, omits credentials and refuses redirects (24.782584ms)
+✔ comparison code matches Go/Rust vectors and binds the local approval purpose (7.918084ms)
+✔ release packager binds every byte and refuses symlinks and unexpected extension files (4.044625ms)
+✔ installed web trust root matches the independent native updater root (0.804125ms)
+✔ changed upstream SDK fails before publishing executable code (16.687875ms)
+✔ failed verification never replaces an existing local copy (0.893292ms)
+✔ HTTP failures stop SDK preparation without creating a file (0.51375ms)
+✔ Telegram server authentication rejects forged, duplicate, stale and future initData (11.806459ms)
+✔ file exports are encrypted on the device, authenticated on decrypt, and reject unsafe filenames (6.899708ms)
+✔ temporary export service verifies sessions and capabilities, serves ciphertext only and deletes completed or expired payloads (39.658458ms)
+✔ bot responds to requested private commands, never echoes chat content or accepts keys (0.227584ms)
+✔ automatic restart waits for a locked idle visible wallet and never interrupts a protected flow (0.462166ms)
+✔ service worker downloads a revision without forcing activation, and every wallet tab must be safe (22.501292ms)
+✔ offline cache serves the matching public shell and never intercepts RPC or wallet download files (0.6525ms)
+✔ Telegram has its own offline entry and scope; export links keep the export page (0.43925ms)
+✔ retired Mini App removes only its own cache and registration while preserving every wallet database (3.664041ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1445.635875

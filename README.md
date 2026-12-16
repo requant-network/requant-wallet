@@ -98,7 +98,7 @@ A transfer review lasts two minutes. Confirmation refreshes selected inputs, che
 
 ## Source and design provenance
 
-Consensus/address/transaction rules are pinned to Requant `ef789d4`, with the portable wallet 0.5.0 library from `ef789d4`; provenance and Apache-2.0 license are in `vendor/`. Encryption matches its wallet v1 format. The approved Requant mark is SVG, not an image-generated approximation.
+The portable wallet 0.10.0 baseline is Requant `845d0e9`, with documented security and network/HD backports. [Network compatibility](docs/NETWORK_COMPATIBILITY.md) records the exact consensus baseline, recovery rules and remaining release qualification. Encryption retains the wallet-v1 format and legacy testnet recovery. The approved Requant mark is SVG, not an image-generated approximation.
 
 - [Desktop concept](design/desktop-overview.png)
 - [Android concept](design/android-core-flows.png)

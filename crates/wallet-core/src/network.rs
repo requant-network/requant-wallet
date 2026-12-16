@@ -105,14 +105,21 @@ impl Node {
             .ok_or("Invalid node response.".into())
     }
     pub async fn info(&self) -> Result<Info> {
-        let info: Info = serde_json::from_value(self.rpc("getinfo", json!([])).await?)
-            .map_err(|_| "Invalid node status.")?;
+        let raw = self.rpc("getinfo", json!([])).await?;
+        let info: Info = serde_json::from_value(raw.clone()).map_err(|_| "Invalid node status.")?;
         if info.network != "test" || info.tip.len() != 64 || hex::decode(&info.tip).is_err() {
             return Err("This wallet requires the Requant testnet.".into());
         }
         let genesis = self.rpc("getblock", json!([0])).await?;
         let net = requant_consensus::params::Network::test();
         let expected = hex::encode(requant_consensus::block::genesis(&net).id(&net));
+        if raw
+            .get("chain_id")
+            .is_some_and(|id| id != &json!(hex::encode(net.chain_id)))
+            || raw.get("genesis").is_some_and(|id| id != &json!(expected))
+        {
+            return Err("The node identity does not match Requant testnet.".into());
+        }
         if genesis["id"].as_str() != Some(expected.as_str()) {
             return Err("The node genesis block does not match Requant testnet.".into());
         }
