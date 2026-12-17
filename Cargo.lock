@@ -3423,7 +3423,7 @@ dependencies = [
 
 [[package]]
 name = "requant-wallet-app"
-version = "0.5.3"
+version = "0.5.5"
 dependencies = [
  "hex",
  "requant-browser-core",
