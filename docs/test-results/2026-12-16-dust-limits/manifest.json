@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "repository": "requant-wallet",
+  "source_commit": "94d9b234777ec2e55dcf70624839bf7661ea6ce2",
+  "host": "macOS aarch64",
+  "network": "isolated private regtest and public unfunded signing fixtures; no public transfers",
+  "runs": [
+    {
+      "command": "cargo test --locked -p requant-wallet-core -p requant-wallet-portable -p requant-browser-core --lib",
+      "rustc": "1.90.0",
+      "exit_code": 0,
+      "passed": 42,
+      "failed": 0,
+      "ignored": 0,
+      "log": "macos-wallet.log",
+      "sha256": "8731190ddde450e81acb7e1d4067e51a2de86dde188bce7d26de8b3db1512bdc"
+    }
+  ],
+  "limits": [
+    "No new GUI, installer or hardware-platform qualification.",
+    "No live node deployment and no dust-filter activation.",
+    "No mainnet/softfork or consensus change."
+  ]
+}

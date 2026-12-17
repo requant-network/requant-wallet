@@ -1,0 +1,211 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.26
+   Compiling quote v1.0.47
+   Compiling libc v0.2.190
+   Compiling syn v3.0.6
+   Compiling cfg-if v1.0.5
+   Compiling getrandom v0.2.15
+   Compiling version_check v0.9.5
+   Compiling generic-array v0.14.7
+   Compiling typenum v1.20.1
+   Compiling rand_core v0.6.4
+   Compiling subtle v2.6.1
+   Compiling synstructure v0.14.0
+   Compiling syn v2.0.119
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.14
+   Compiling cc v1.6.0
+   Compiling crypto-common v0.1.7
+   Compiling zerofrom-derive v0.1.8
+   Compiling zerofrom v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling zeroize_derive v1.5.0
+   Compiling zeroize v1.9.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling yoke v0.8.3
+   Compiling zerovec-derive v0.11.6
+   Compiling itoa v1.0.18
+   Compiling displaydoc v0.2.7
+   Compiling zerovec v0.11.8
+   Compiling block-buffer v0.10.4
+   Compiling pin-project-lite v0.2.17
+   Compiling bytes v1.12.1
+   Compiling digest v0.10.7
+   Compiling futures-core v0.3.34
+   Compiling once_cell v1.21.4
+   Compiling writeable v0.6.4
+   Compiling tinystr v0.8.4
+   Compiling semver v1.0.28
+   Compiling serde_core v1.0.229
+   Compiling litemap v0.8.3
+   Compiling smallvec v1.16.2
+   Compiling icu_locale_core v2.3.0
+   Compiling rustc_version v0.4.1
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling ring v0.17.14
+   Compiling tokio-macros v2.7.2
+   Compiling cpufeatures v0.2.17
+   Compiling mio v1.2.4
+   Compiling socket2 v0.6.5
+   Compiling serde v1.0.229
+   Compiling icu_normalizer_data v2.3.0
+   Compiling utf8_iter v1.0.4
+   Compiling bitcoin-io v0.1.101
+   Compiling icu_properties_data v2.3.0
+   Compiling icu_collections v2.3.0
+   Compiling tokio v1.53.2
+   Compiling icu_provider v2.3.1
+   Compiling curve25519-dalek v4.1.3
+   Compiling http v1.5.0
+   Compiling serde_derive v1.0.229
+   Compiling percent-encoding v2.3.2
+   Compiling arrayvec v0.7.8
+   Compiling hex-conservative v0.2.3
+   Compiling http-body v1.1.0
+   Compiling rustls-pki-types v1.15.1
+   Compiling secp256k1-sys v0.10.1
+   Compiling inout v0.1.4
+   Compiling slab v0.4.12
+   Compiling signature v2.2.0
+   Compiling serde_json v1.0.140
+   Compiling httparse v1.10.1
+   Compiling untrusted v0.9.0
+   Compiling wasm-bindgen-shared v0.2.129
+   Compiling futures-task v0.3.34
+   Compiling ryu v1.0.23
+   Compiling futures-util v0.3.34
+   Compiling ed25519 v2.2.3
+   Compiling cipher v0.4.4
+   Compiling icu_properties v2.3.0
+   Compiling bitcoin_hashes v0.14.101
+   Compiling icu_normalizer v2.3.0
+   Compiling sha2 v0.10.9
+   Compiling universal-hash v0.5.1
+   Compiling hex_lit v0.1.1
+   Compiling rustls v0.23.46
+   Compiling opaque-debug v0.3.1
+   Compiling try-lock v0.2.5
+   Compiling rustversion v1.0.23
+   Compiling base64ct v1.8.3
+   Compiling memchr v2.8.3
+   Compiling tower-service v0.3.3
+   Compiling password-hash v0.5.0
+   Compiling want v0.3.2
+   Compiling poly1305 v0.8.0
+   Compiling ed25519-dalek v2.2.0
+   Compiling idna_adapter v1.2.2
+   Compiling chacha20 v0.9.1
+   Compiling rustls-webpki v0.103.15
+   Compiling form_urlencoded v1.2.2
+   Compiling tracing-core v0.1.36
+   Compiling blake2 v0.10.6
+   Compiling aead v0.5.2
+   Compiling atomic-waker v1.1.2
+   Compiling tnet v1.0.0 (/Users/artemiy/.codex/worktrees/requant-dust-wallet/requant-wallet/vendor/tnet)
+   Compiling bitcoin v0.32.102
+   Compiling bitflags v2.13.2
+   Compiling requant-consensus v0.1.0 (/Users/artemiy/.codex/worktrees/requant-dust-wallet/requant-wallet/vendor/consensus)
+   Compiling argon2 v0.5.3
+   Compiling hyper v1.12.0
+   Compiling chacha20poly1305 v0.10.1
+   Compiling tracing v0.1.44
+   Compiling idna v1.1.0
+   Compiling secp256k1 v0.29.1
+   Compiling base58ck v0.1.101
+   Compiling keccak v0.1.6
+   Compiling sync_wrapper v1.0.2
+   Compiling futures-channel v0.3.34
+   Compiling tower-layer v0.3.3
+   Compiling ipnet v2.12.2
+   Compiling hex v0.4.3
+   Compiling getrandom v0.4.3
+   Compiling base64 v0.23.1
+   Compiling bech32 v0.11.1
+   Compiling bitcoin-units v0.1.101
+   Compiling rustix v1.1.5
+   Compiling bumpalo v3.20.3
+   Compiling wasm-bindgen-macro-support v0.2.129
+   Compiling hyper-util v0.1.21
+   Compiling tower v0.5.3
+   Compiling tokio-rustls v0.26.6
+   Compiling sha3 v0.10.8
+   Compiling wasm-bindgen v0.2.129
+   Compiling url v2.5.8
+   Compiling webpki-roots v1.0.9
+   Compiling errno v0.3.14
+   Compiling base64 v0.22.1
+   Compiling hyper-rustls v0.27.10
+   Compiling tower-http v0.6.11
+   Compiling wasm-bindgen-macro v0.2.129
+   Compiling serde_urlencoded v0.7.1
+   Compiling http-body-util v0.1.5
+   Compiling log v0.4.34
+   Compiling fastrand v2.5.0
+   Compiling reqwest v0.12.28
+   Compiling tempfile v3.27.0
+   Compiling requant-wallet-portable v0.10.0 (/Users/artemiy/.codex/worktrees/requant-dust-wallet/requant-wallet/vendor/wallet)
+   Compiling minisign-verify v0.3.0
+   Compiling requant-wallet-core v0.1.0 (/Users/artemiy/.codex/worktrees/requant-dust-wallet/requant-wallet/crates/wallet-core)
+   Compiling requant-browser-core v0.1.0 (/Users/artemiy/.codex/worktrees/requant-dust-wallet/requant-wallet/crates/browser-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 49.89s
+     Running unittests src/lib.rs (target/debug/deps/requant_browser_core-023180b23d732a2b)
+
+running 9 tests
+test releases::tests::forged_server_manifest_fails_closed ... ok
+test protocol_tests::public_api_disables_new_swaps_before_keys_or_funding_are_used ... ok
+test releases::tests::strict_paths_versions_and_asset_binding ... ok
+test protocol_tests::package_verifies_parents_order_owner_values_and_duplicate_spends ... ok
+test releases::tests::genuine_signature_tampering_cross_product_and_rollback ... ok
+test protocol_tests::usdt_uses_known_contract_local_signing_and_refund_deadlines ... ok
+test protocol_tests::lightning_offer_binds_hash_amount_network_and_expiry ... ok
+test protocol_tests::channel_end_to_end_and_monotonic_state_storage ... ok
+test protocol_tests::encrypted_swaps_check_offer_and_refuse_tampered_backups ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.01s
+
+     Running unittests src/lib.rs (target/debug/deps/requant_wallet_core-343ca7dc6cbc421d)
+
+running 3 tests
+test network::recast_tests::relay_rejects_arbitrary_actions_and_secret_payloads ... ok
+test transfer::dust_tests::exact_fee_is_reviewed_and_stale_dust_reviews_cannot_sign ... ok
+test transfer::input_limit_tests::full_size_transfer_signs_but_oversized_review_and_signing_fail ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+
+     Running unittests src/lib.rs (target/debug/deps/requant_wallet_portable-d72ae644593b109a)
+
+running 30 tests
+test btc::tests::basic_auth_encoding ... ok
+test fund::test_network_fund_address ... ok
+test hd::tests::hmac_sha512_rfc4231_case_2 ... ok
+test contracts::tests::a_tampered_condition_file_is_refused ... ok
+test hd::tests::word_list_is_the_bip39_one ... ok
+test btc::tests::wrong_keys_secrets_and_amounts_are_refused ... ok
+test hd::tests::slip10_ed25519_vector_1 ... ok
+test import_and_dust_limits::import_cost_is_rejected_before_argon2_allocation ... ok
+test ln::tests::decodes_a_regtest_hold_invoice_from_lnd ... ok
+test btc::tests::script_address_and_both_paths ... ok
+test payment_batch_limits::recipient_batch_size_is_checked_before_signing ... ok
+test swap::tests::prices_confirmations_and_time_locks ... ok
+test import_and_dust_limits::dust_change_boundaries_preserve_payments_and_exact_fees ... ok
+test hd::tests::phrases_are_checked_and_forgiving_about_form ... ok
+test channel::tests::forged_files_and_states_are_refused ... ok
+test swap::tests::the_taker_checks_the_offer ... ok
+test swap::tests::the_taker_checks_a_usdt_offer ... ok
+test tests::transfer_building ... ok
+test tron::tests::revert_reasons ... ok
+test tron::tests::protobuf_matches_a_known_transaction ... ok
+test contracts::tests::every_path_unlocks_its_condition_and_signs ... ok
+test tron::tests::addresses_and_known_ids ... ok
+test channel::tests::a_channel_from_opening_to_closing ... ok
+test legacy_input_limits::legacy_builder_respects_the_relay_size_budget ... ok
+test wallet::tests::offline_payment_is_checked_against_the_seed ... ok
+test wallet::tests::restore_scan_finds_used_addresses_past_gaps ... ok
+test tests::payments_fees_and_sweeps ... ok
+test hd::tests::bip39_vectors ... ok
+test wallet::tests::file_roundtrip_watch_copy_and_encryption ... ok
+test keyfile::encrypted_key_files ... ok
+
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.74s
+
