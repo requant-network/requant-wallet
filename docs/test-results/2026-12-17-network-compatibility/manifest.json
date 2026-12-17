@@ -1,0 +1,25 @@
+{
+  "core_reference_tests": 4,
+  "platform": "macOS aarch64",
+  "rust": "1.90.0",
+  "node": "24.15.0",
+  "mainnet_activated": false,
+  "live_transfers": false,
+  "ci_browser": "pending PR run",
+  "rust_tests": {
+    "passed": 77,
+    "failed": 0,
+    "ignored": 0
+  },
+  "javascript_tests": {
+    "passed": 33,
+    "failed": 0
+  },
+  "sha256": {
+    "wallet-rust.log": "c4ad515b2951622eb066590b9fff4369c83d8a7893ee810959d7af968055f5cc",
+    "wallet-hex-regression.log": "151a6ceeb0ffc8d00e44c8c35d266a87cecb0480372b4ff0caca89b764d461e4",
+    "core-vectors.log": "5f3796884e677301994fff801fa2ee987f7558538a1f673de3c46bbeccdf4a20",
+    "core-reference-harness.rs": "f714d57b24d181cdb894ad42505651c42d1b86258c3b7ea807a5941a91d2b52e",
+    "wallet-js.log": "045e6626365cbeb1519366c1d66bc509f60eea3de9260833b86c571e0a5c7168"
+  }
+}
