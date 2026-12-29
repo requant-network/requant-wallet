@@ -10,7 +10,29 @@ Version 0.4.0 bootstraps updates. Earlier desktop/Android/ZIP builds must be rep
 
 ## Release operation
 
-Run `.github/workflows/build.yml` and extension checks for the release commits. Download artifacts from these exact successful runs into a fresh directory (including `requant-web-wallet` and the extension ZIP). Inspect the builds and run their tests before signing.
+Run `.github/workflows/build.yml` and extension checks for the release commits. Collect wallet artifacts from the exact successful `push` or `workflow_dispatch` run (a PR synthetic merge is deliberately rejected):
+
+```sh
+node scripts/collect-release-artifacts.mjs --run=SUCCESSFUL_WALLET_RUN_ID \
+  --commit=FULL_REVIEWED_WALLET_SHA --version=0.5.5 --output=/absolute/fresh-artifacts
+```
+
+The collector requires `gh`, Python 3 and GitHub access. It checks the run/source,
+verifies each downloaded archive against GitHub's SHA256 digest, safely extracts
+only the five expected wallet artifact groups, and writes
+`wallet-build-manifest.json` with the run/artifact IDs and per-file hashes.
+Original CI archives remain in the sibling `fresh-artifacts.archives` directory.
+An incomplete download produces no inventory and cannot be signed. Do not edit
+or reconstruct the inventory from an unrelated directory: it is local evidence
+of the trusted download, not a separately signed GitHub attestation.
+
+Download the extension ZIP and its CI `build-manifest.json` from its own reviewed
+successful run into a separate subdirectory of the collected input. Inspect the
+builds and run their tests before signing. `prepare-update-release.mjs` verifies
+the wallet inventory's source, version and every selected installer, Android
+metadata and web asset before creating output or accessing the signing key.
+Old installers cannot be relabelled by only changing `--commit`.
+
 
 Keep the extension's CI `build-manifest.json` beside its ZIP. The publisher checks its product, network, version, source commit and ZIP hash before creating output or accessing the signing key. Use the actual built commit: pull-request CI can build a synthetic merge commit rather than the branch head. For publication, prefer the successful post-merge `main` run and review that exact commit.
 

@@ -1,4 +1,5 @@
 import { signRelease } from "./signed-release.mjs";
+import { validateWalletProvenance } from "./release-provenance.mjs";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import {
@@ -71,6 +72,38 @@ if (
   throw new Error(
     "Extension CI provenance or ZIP hash mismatch. Nothing was signed.",
   );
+// Resolve and verify every wallet input before creating output or reading a key.
+const winSource = one((f) => f.endsWith(".exe"));
+const macSource = one((f) => f.endsWith(".app.tar.gz"));
+const dmgSource = one((f) => f.endsWith(".dmg"));
+const linuxSource = one((f) => f.endsWith(".AppImage"));
+const debSource = one((f) => f.endsWith(".deb"));
+const androidSource = one((f) => f.endsWith(".apk"));
+const webDir = one((f) => f.endsWith("/requant-web-wallet/index.html"));
+validateWalletProvenance(
+  input,
+  [
+    winSource,
+    macSource,
+    dmgSource,
+    linuxSource,
+    debSource,
+    androidSource,
+    `${androidSource}.metadata.txt`,
+    ...all.filter((f) => f.startsWith(`${dirname(webDir)}/`)),
+  ],
+  args["--commit"],
+  version,
+);
+const metadata = readFileSync(`${androidSource}.metadata.txt`, "utf8");
+if (
+  !metadata.includes("name='network.requant.wallet'") ||
+  !metadata.includes(`versionName='${version}'`)
+)
+  throw new Error("Android package identity/version mismatch.");
+const versionCode = Number(metadata.match(/versionCode='([0-9]+)'/)?.[1]);
+if (!Number.isSafeInteger(versionCode) || versionCode <= 0)
+  throw new Error("Invalid Android version code.");
 mkdirSync(output, { recursive: true });
 const files = [];
 function copy(source, name, signed = false) {
@@ -110,40 +143,19 @@ function copy(source, name, signed = false) {
       : {}),
   };
 }
-const win = copy(
-  one((f) => f.endsWith(".exe")),
-  `Requant-Wallet_${version}_windows-x64.exe`,
-  true,
-);
+const win = copy(winSource, `Requant-Wallet_${version}_windows-x64.exe`, true);
 const mac = copy(
-  one((f) => f.endsWith(".app.tar.gz")),
+  macSource,
   `Requant-Wallet_${version}_macos-universal.app.tar.gz`,
   true,
 );
-copy(
-  one((f) => f.endsWith(".dmg")),
-  `Requant-Wallet_${version}_macos-universal.dmg`,
-);
+copy(dmgSource, `Requant-Wallet_${version}_macos-universal.dmg`);
 const linux = copy(
-  one((f) => f.endsWith(".AppImage")),
+  linuxSource,
   `Requant-Wallet_${version}_linux-x64.AppImage`,
   true,
 );
-const deb = copy(
-  one((f) => f.endsWith(".deb")),
-  `Requant-Wallet_${version}_linux-x64.deb`,
-  true,
-);
-const androidSource = one((f) => f.endsWith(".apk"));
-const metadata = readFileSync(`${androidSource}.metadata.txt`, "utf8");
-if (
-  !metadata.includes("name='network.requant.wallet'") ||
-  !metadata.includes(`versionName='${version}'`)
-)
-  throw new Error("Android package identity/version mismatch.");
-const versionCode = Number(metadata.match(/versionCode='([0-9]+)'/)?.[1]);
-if (!Number.isSafeInteger(versionCode) || versionCode <= 0)
-  throw new Error("Invalid Android version code.");
+const deb = copy(debSource, `Requant-Wallet_${version}_linux-x64.deb`, true);
 const android = {
   version,
   versionCode,
@@ -153,7 +165,6 @@ copy(
   extensionSource,
   `Requant-Wallet-Extension_${version}_chromium-testnet.zip`,
 );
-const webDir = one((f) => f.endsWith("/requant-web-wallet/index.html"));
 const webZip = join(output, `Requant-Web-Wallet_${version}_testnet.zip`);
 const zip = spawnSync("zip", ["-q", "-r", webZip, "."], {
   cwd: resolve(webDir, ".."),
