@@ -168,6 +168,50 @@ test("publisher binds each product to its own reviewed source commit", () => {
       false,
       "Stale input must be rejected before creating output/signing",
     );
+    const androidMetadataPath = join(
+      input,
+      walletArtifactNames[3],
+      "app.apk.metadata.txt",
+    );
+    const validMetadata = readFileSync(androidMetadataPath, "utf8");
+    for (const metadata of [
+      `package: name='wrong.package' versionName='${version}' versionCode='503'`,
+      "package: name='network.requant.wallet' versionName='99.0.0' versionCode='503'",
+      `package: name='network.requant.wallet' versionName='${version}' versionCode='0'`,
+    ]) {
+      writeFileSync(androidMetadataPath, metadata);
+      provenance.files = provenance.files.map((file) =>
+        fileRecord(input, join(input, file.path)),
+      );
+      writeFileSync(join(input, inventoryName), JSON.stringify(provenance));
+      const invalidAndroid = spawnSync(
+        process.execPath,
+        [
+          "scripts/prepare-update-release.mjs",
+          `--input=${input}`,
+          `--output=${output}`,
+          "--key=unused-test-path",
+          `--commit=${walletCommit}`,
+          `--extension-commit=${extensionCommit}`,
+        ],
+        { encoding: "utf8", env },
+      );
+      assert.notEqual(invalidAndroid.status, 0);
+      assert.match(
+        invalidAndroid.stderr,
+        /Android package identity\/version mismatch|Invalid Android version code/,
+      );
+      assert.equal(
+        existsSync(output),
+        false,
+        "Invalid Android metadata must not create output or reach signing",
+      );
+    }
+    writeFileSync(androidMetadataPath, validMetadata);
+    provenance.files = provenance.files.map((file) =>
+      fileRecord(input, join(input, file.path)),
+    );
+    writeFileSync(join(input, inventoryName), JSON.stringify(provenance));
     const result = spawnSync(
       process.execPath,
       [

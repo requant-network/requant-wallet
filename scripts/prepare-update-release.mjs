@@ -95,6 +95,15 @@ validateWalletProvenance(
   args["--commit"],
   version,
 );
+const metadata = readFileSync(`${androidSource}.metadata.txt`, "utf8");
+if (
+  !metadata.includes("name='network.requant.wallet'") ||
+  !metadata.includes(`versionName='${version}'`)
+)
+  throw new Error("Android package identity/version mismatch.");
+const versionCode = Number(metadata.match(/versionCode='([0-9]+)'/)?.[1]);
+if (!Number.isSafeInteger(versionCode) || versionCode <= 0)
+  throw new Error("Invalid Android version code.");
 mkdirSync(output, { recursive: true });
 const files = [];
 function copy(source, name, signed = false) {
@@ -147,15 +156,6 @@ const linux = copy(
   true,
 );
 const deb = copy(debSource, `Requant-Wallet_${version}_linux-x64.deb`, true);
-const metadata = readFileSync(`${androidSource}.metadata.txt`, "utf8");
-if (
-  !metadata.includes("name='network.requant.wallet'") ||
-  !metadata.includes(`versionName='${version}'`)
-)
-  throw new Error("Android package identity/version mismatch.");
-const versionCode = Number(metadata.match(/versionCode='([0-9]+)'/)?.[1]);
-if (!Number.isSafeInteger(versionCode) || versionCode <= 0)
-  throw new Error("Invalid Android version code.");
 const android = {
   version,
   versionCode,
