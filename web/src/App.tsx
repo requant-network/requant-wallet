@@ -1,4 +1,5 @@
 import RecastConnect from "./RecastConnect";
+import { errorMessage } from "../../src/error-message.mjs";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   ArrowUpRight,
@@ -415,9 +416,7 @@ export default function App() {
     try {
       await fn();
     } catch (e) {
-      setError(
-        e instanceof Error ? e.message : "This action could not be completed.",
-      );
+      setError(errorMessage(e, "This action could not be completed."));
     } finally {
       actionRunning.current = false;
       setBusy("");
@@ -485,9 +484,7 @@ export default function App() {
             setNotice("Recovery scan complete.");
           } catch (e) {
             setError(
-              e instanceof Error
-                ? e.message
-                : "Recovery scan incomplete. Continue in Settings.",
+              errorMessage(e, "Recovery scan incomplete. Continue in Settings."),
             );
           }
         }
