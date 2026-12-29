@@ -1,4 +1,10 @@
 [workspace]
 resolver = "2"
-members = ["crates/wallet-core", "crates/browser-core", "vendor/wallet", "crates/tauri-plugin-wallet-share", "src-tauri", "vendor/consensus", "vendor/tnet"]
+members = ["crates/linux-compat", "crates/wallet-core", "crates/browser-core", "vendor/wallet", "crates/tauri-plugin-wallet-share", "src-tauri", "vendor/consensus", "vendor/tnet"]
 default-members = ["crates/wallet-core"]
+
+# Keep upstream GLib outside the workspace while preserving GTK 0.18 compatibility.
+exclude = ["vendor/glib"]
+
+[patch.crates-io]
+glib = { path = "vendor/glib" }
