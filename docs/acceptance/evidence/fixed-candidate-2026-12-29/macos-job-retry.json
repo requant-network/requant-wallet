@@ -1,0 +1,13 @@
+{
+  "repository": "requant-network/requant-wallet",
+  "runId": 52595162412,
+  "sourceCommit": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+  "originalJobId": 162746519092,
+  "retryRequestedAt": "2026-12-29T19:37:02.973752+00:00",
+  "retryCount": 1,
+  "scope": "Only the cancelled macOS job; successful jobs retained.",
+  "reason": "Hosted runner could not acquire the macOS job after multiple attempts; macOS arm64 capacity constraint notice.",
+  "sourceChanged": false,
+  "runnerLabelsChanged": false,
+  "billingOrQuotaChanged": false
+}

@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "purpose": "Fixed testnet build candidate evidence; not a signed release manifest",
+  "complete": true,
+  "published": false,
+  "createdAt": "2026-12-29T20:01:59.008188+00:00",
+  "network": "testnet",
+  "version": "0.5.5",
+  "sources": {
+    "createdAt": "2026-12-29T19:19:51.334533+00:00",
+    "branch": "codex/fixed-testnet-candidate-20261229",
+    "repositories": [
+      {
+        "repository": "requant-network/requant-wallet",
+        "main": "9a518ba6c8370580b811b34fac3df1e3b9a0c48c",
+        "sourceCommit": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+        "sourceTree": "4b6eafb8bc2847b3c763083d34f6356a9f07eedd",
+        "pullRequests": {
+          "17": "11c4b5c8aac8e33509723fd5b0adb06398a8621f",
+          "18": "fe009254b56194f21968e94de5a483530174d1f5",
+          "19": "1a5236de5bcfc40b0e3b936eba9e15a448c1dd2e",
+          "20": "31e1049b02ddb7ad8c43ee1db1ed79c3c12bbeb9"
+        },
+        "mergeCommits": [
+          "926f561508cb01b94d1d1397e7fe232c1afc19c0 3198a19b1e988d04f623ff401aefe95e15f6e8bc 31e1049b02ddb7ad8c43ee1db1ed79c3c12bbeb9 Merge PR #20 into fixed testnet candidate",
+          "3198a19b1e988d04f623ff401aefe95e15f6e8bc caf1ad4baf5bdf7e6d25d0f7781bf0ca02ac8bf1 1a5236de5bcfc40b0e3b936eba9e15a448c1dd2e Merge PR #19 into fixed testnet candidate",
+          "caf1ad4baf5bdf7e6d25d0f7781bf0ca02ac8bf1 2f5f0e09af3ee1c59e16b6d8ec19263af03678f8 fe009254b56194f21968e94de5a483530174d1f5 Merge PR #18 into fixed testnet candidate",
+          "2f5f0e09af3ee1c59e16b6d8ec19263af03678f8 9a518ba6c8370580b811b34fac3df1e3b9a0c48c 11c4b5c8aac8e33509723fd5b0adb06398a8621f Merge PR #17 into fixed testnet candidate"
+        ],
+        "worktreeClean": true,
+        "mergeConflicts": false,
+        "diffCheck": {
+          "exitCode": 2,
+          "output": "vendor/glib/LICENSE:18: new blank line at EOF.",
+          "note": "Existing vendored license whitespace preserved unchanged."
+        }
+      },
+      {
+        "repository": "requant-network/requant-wallet-extension",
+        "main": "cf2ef6c6652fcacee6c8ada0d24bd2ae12f2fc6e",
+        "sourceCommit": "380d497b96e6d91d7592f547e81bed71543629f8",
+        "sourceTree": "34ec717118e0ff023bc11092022d4a93e8f49785",
+        "pullRequests": {
+          "14": "b48514fccd2cd26bf1635def7cd5277fca4d98ee",
+          "15": "213383d9e98ef19fba38db4e6801a9dd8ae88495"
+        },
+        "mergeCommits": [
+          "380d497b96e6d91d7592f547e81bed71543629f8 97f043c1b2fc7a1f9b216bb53717ce9fcb935b2b 213383d9e98ef19fba38db4e6801a9dd8ae88495 Merge PR #15 into fixed testnet candidate",
+          "97f043c1b2fc7a1f9b216bb53717ce9fcb935b2b cf2ef6c6652fcacee6c8ada0d24bd2ae12f2fc6e b48514fccd2cd26bf1635def7cd5277fca4d98ee Merge PR #14 into fixed testnet candidate"
+        ],
+        "worktreeClean": true,
+        "mergeConflicts": false,
+        "diffCheck": {
+          "exitCode": 0,
+          "output": "",
+          "note": "Passed."
+        }
+      }
+    ]
+  },
+  "integrationGates": {
+    "observedAt": "2026-12-29T19:49:14.130607+00:00",
+    "repositories": {
+      "wallet": {
+        "main": {
+          "target": {
+            "oid": "9a518ba6c8370580b811b34fac3df1e3b9a0c48c"
+          }
+        },
+        "source": {
+          "target": {
+            "oid": "926f561508cb01b94d1d1397e7fe232c1afc19c0"
+          }
+        },
+        "pr17": {
+          "number": 17,
+          "state": "OPEN",
+          "headRefOid": "11c4b5c8aac8e33509723fd5b0adb06398a8621f",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "mergeStateStatus": "BLOCKED"
+        },
+        "pr18": {
+          "number": 18,
+          "state": "OPEN",
+          "headRefOid": "fe009254b56194f21968e94de5a483530174d1f5",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "mergeStateStatus": "BLOCKED"
+        },
+        "pr19": {
+          "number": 19,
+          "state": "OPEN",
+          "headRefOid": "1a5236de5bcfc40b0e3b936eba9e15a448c1dd2e",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "mergeStateStatus": "BLOCKED"
+        },
+        "pr20": {
+          "number": 20,
+          "state": "OPEN",
+          "headRefOid": "31e1049b02ddb7ad8c43ee1db1ed79c3c12bbeb9",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "mergeStateStatus": "BLOCKED"
+        }
+      },
+      "extension": {
+        "main": {
+          "target": {
+            "oid": "cf2ef6c6652fcacee6c8ada0d24bd2ae12f2fc6e"
+          }
+        },
+        "source": {
+          "target": {
+            "oid": "380d497b96e6d91d7592f547e81bed71543629f8"
+          }
+        },
+        "docs": {
+          "target": {
+            "oid": "83004b91cb9bdbcf76125d748dbbb6bb7d75a999"
+          }
+        },
+        "pr14": {
+          "number": 14,
+          "state": "OPEN",
+          "headRefOid": "b48514fccd2cd26bf1635def7cd5277fca4d98ee",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "mergeStateStatus": "BLOCKED"
+        },
+        "pr15": {
+          "number": 15,
+          "state": "OPEN",
+          "headRefOid": "213383d9e98ef19fba38db4e6801a9dd8ae88495",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "mergeStateStatus": "BLOCKED"
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "databaseId": 52595162412,
+      "headSha": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412",
+      "workflowName": "Testnet wallet builds"
+    },
+    {
+      "databaseId": 52595170500,
+      "headSha": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595170500",
+      "workflowName": "Wallet browser E2E"
+    },
+    {
+      "databaseId": 52595181064,
+      "headSha": "380d497b96e6d91d7592f547e81bed71543629f8",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "url": "https://github.com/requant-network/requant-wallet-extension/actions/runs/52595181064",
+      "workflowName": "Build and test extension"
+    }
+  ],
+  "wallet": {
+    "schema": 1,
+    "product": "Requant Wallet",
+    "repository": "requant-network/requant-wallet",
+    "network": "testnet",
+    "version": "0.5.5",
+    "sourceCommit": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+    "run": {
+      "conclusion": "success",
+      "databaseId": 52595162412,
+      "event": "workflow_dispatch",
+      "headSha": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+      "status": "completed",
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412"
+    },
+    "artifacts": [
+      {
+        "id": 18176123106,
+        "name": "requant-wallet-windows-x64",
+        "size_in_bytes": 5665130,
+        "digest": "sha256:422ba6f0df0cbf129f22f89b8801616c97e25365895709d319870099b0a7da9c",
+        "downloadedDigest": "sha256:422ba6f0df0cbf129f22f89b8801616c97e25365895709d319870099b0a7da9c"
+      },
+      {
+        "id": 18178099262,
+        "name": "requant-wallet-macos-universal",
+        "size_in_bytes": 27116615,
+        "digest": "sha256:2d0902828f0e895233eb4ab5f272ac9dea469984f3c325fc40c6b1394d096c8e",
+        "downloadedDigest": "sha256:2d0902828f0e895233eb4ab5f272ac9dea469984f3c325fc40c6b1394d096c8e"
+      },
+      {
+        "id": 18176139545,
+        "name": "requant-wallet-linux-x64",
+        "size_in_bytes": 94788578,
+        "digest": "sha256:0ccf237a8045aa347946deab802cd4ac462e0aa02edc8f959c4c197d4081950e",
+        "downloadedDigest": "sha256:0ccf237a8045aa347946deab802cd4ac462e0aa02edc8f959c4c197d4081950e"
+      },
+      {
+        "id": 18176402254,
+        "name": "requant-wallet-android-arm64",
+        "size_in_bytes": 7003888,
+        "digest": "sha256:256a02b237e1780743b24e88ffa69bde62bb7952bb3a50d3a1df42e7ba7d7563",
+        "downloadedDigest": "sha256:256a02b237e1780743b24e88ffa69bde62bb7952bb3a50d3a1df42e7ba7d7563"
+      },
+      {
+        "id": 18176996142,
+        "name": "requant-web-wallet",
+        "size_in_bytes": 1293141,
+        "digest": "sha256:163710e4c5d3299205de4165a51184af631015c6c8f15ba53318f67f4ef83e40",
+        "downloadedDigest": "sha256:163710e4c5d3299205de4165a51184af631015c6c8f15ba53318f67f4ef83e40"
+      }
+    ],
+    "files": [
+      {
+        "path": "requant-wallet-android-arm64/universal/release/app-universal-release.apk",
+        "bytes": 19774340,
+        "sha256": "b3d420774d81067f13a696ff1a3c2628d4e8c3efa62789b38b17fef6422855dc"
+      },
+      {
+        "path": "requant-wallet-android-arm64/universal/release/app-universal-release.apk.metadata.txt",
+        "bytes": 192,
+        "sha256": "ff5e754846307718f79c558a1eda2ca4d28e42c45226018a693ba15f456fab99"
+      },
+      {
+        "path": "requant-wallet-linux-x64/x86_64-unknown-linux-gnu/release/bundle/appimage/Requant Wallet_0.5.5_amd64.AppImage",
+        "bytes": 86751736,
+        "sha256": "b70454e2cf095213c5a1b720d73109a7d37378ed8e297f545a9687f278637c21"
+      },
+      {
+        "path": "requant-wallet-linux-x64/x86_64-unknown-linux-gnu/release/bundle/deb/Requant Wallet_0.5.5_amd64.deb",
+        "bytes": 8703188,
+        "sha256": "8f7402efac24bd620917ba11478145085bd17445de016bbbcdafb398ec3bd9ab"
+      },
+      {
+        "path": "requant-wallet-macos-universal/universal-apple-darwin/release/bundle/dmg/Requant Wallet_0.5.5_universal.dmg",
+        "bytes": 13607605,
+        "sha256": "f4d87cfda6df1f266ac6208f6ebd2d4b2a6b2758756b1606644015097741a180"
+      },
+      {
+        "path": "requant-wallet-macos-universal/universal-apple-darwin/release/bundle/macos/Requant-Wallet.app.tar.gz",
+        "bytes": 13619518,
+        "sha256": "5d5697af494328adf3c8a8b061e255baf0918cad922a5892c7959b741893eaf2"
+      },
+      {
+        "path": "requant-wallet-windows-x64/x86_64-pc-windows-msvc/release/bundle/nsis/Requant Wallet_0.5.5_x64-setup.exe",
+        "bytes": 5682462,
+        "sha256": "3e45a056f552279337c8e8bcb1cc4a0106611d401465224150b436b8bd70d301"
+      },
+      {
+        "path": "requant-web-wallet/assets/core.worker-t6VU3v7A.js",
+        "bytes": 6052,
+        "sha256": "c16ad7ff85046bb1c50bbbe8552645d048e6a5f7d01dcc0ebdbf26367e08280d"
+      },
+      {
+        "path": "requant-web-wallet/assets/ibm-plex-sans-400-BTB9ndPq.ttf",
+        "bytes": 205252,
+        "sha256": "6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16"
+      },
+      {
+        "path": "requant-web-wallet/assets/ibm-plex-sans-500-DPg3uh6f.ttf",
+        "bytes": 205292,
+        "sha256": "6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742"
+      },
+      {
+        "path": "requant-web-wallet/assets/ibm-plex-sans-700-Dp8tcVxm.ttf",
+        "bytes": 205220,
+        "sha256": "e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100"
+      },
+      {
+        "path": "requant-web-wallet/assets/native-platform-DUTk5-17.js",
+        "bytes": 12186,
+        "sha256": "e0f55e7feb2a299f4a951fa13e87c6e5f88f02199a611a61befde5386912c3bb"
+      },
+      {
+        "path": "requant-web-wallet/assets/requant_browser_core_bg-Bmtm6VFo.wasm",
+        "bytes": 1514222,
+        "sha256": "2b31ea56c19af5147ce91721f0e8a72cc85417c92899fa27596d7f73246914d7"
+      },
+      {
+        "path": "requant-web-wallet/assets/update-policy-DO7b6itR.js",
+        "bytes": 8706,
+        "sha256": "a7f0b16b8faa24b047b393d9ecdd1a3f580931f695ef9dc7ddbab0d86d30471a"
+      },
+      {
+        "path": "requant-web-wallet/assets/wallet-BG4UTFuO.css",
+        "bytes": 22749,
+        "sha256": "24e92ed696922f258343c53f4ec9628f96999bfae69b4f205e5be93d0eb8725a"
+      },
+      {
+        "path": "requant-web-wallet/assets/wallet-gROAgSTM.js",
+        "bytes": 341629,
+        "sha256": "8b75eaf1f718f246f833702b15a702279eb56e26ff28d243d70db8d4c2c076bb"
+      },
+      {
+        "path": "requant-web-wallet/fonts/ibm-plex-sans-400.ttf",
+        "bytes": 205252,
+        "sha256": "6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16"
+      },
+      {
+        "path": "requant-web-wallet/fonts/ibm-plex-sans-500.ttf",
+        "bytes": 205292,
+        "sha256": "6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742"
+      },
+      {
+        "path": "requant-web-wallet/fonts/ibm-plex-sans-700.ttf",
+        "bytes": 205220,
+        "sha256": "e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100"
+      },
+      {
+        "path": "requant-web-wallet/fonts/LICENSE.txt",
+        "bytes": 4363,
+        "sha256": "37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d"
+      },
+      {
+        "path": "requant-web-wallet/index.html",
+        "bytes": 794,
+        "sha256": "2c4c26a017ed23ea5cc1600372c67149a1368e66f9a7835f489dcd1259bed70f"
+      },
+      {
+        "path": "requant-web-wallet/requant-mark.svg",
+        "bytes": 208,
+        "sha256": "91b50dfe8d3897c14dfe3aa5c6a7467220ea5789f3d4b6160fb32edb4ccd7d2d"
+      },
+      {
+        "path": "requant-web-wallet/sw-telegram.js",
+        "bytes": 752,
+        "sha256": "545a4496d516546eb46ee3bf54ca7546347c48dd1d12271f131b9989e5a3998f"
+      },
+      {
+        "path": "requant-web-wallet/sw.js",
+        "bytes": 3377,
+        "sha256": "e290a4efe41e0fdc2f74504d36099451222207e1bec5d8b1dd39d6902eabfe90"
+      },
+      {
+        "path": "requant-web-wallet/version.json",
+        "bytes": 50,
+        "sha256": "b38d75043983da2eabb16ce58f1fa3f84f05e0f6155e40e6e1eaf48abb9ba89a"
+      }
+    ]
+  },
+  "extension": {
+    "schema": 1,
+    "product": "Requant Wallet Extension",
+    "repository": "requant-network/requant-wallet-extension",
+    "network": "testnet",
+    "version": "0.5.5",
+    "sourceCommit": "380d497b96e6d91d7592f547e81bed71543629f8",
+    "run": {
+      "conclusion": "success",
+      "databaseId": 52595181064,
+      "event": "workflow_dispatch",
+      "headSha": "380d497b96e6d91d7592f547e81bed71543629f8",
+      "status": "completed",
+      "url": "https://github.com/requant-network/requant-wallet-extension/actions/runs/52595181064"
+    },
+    "artifact": {
+      "id": 18176277161,
+      "name": "requant-wallet-extension-chromium",
+      "size_in_bytes": 1878440,
+      "digest": "sha256:754cf78990270dde6dc04a13a897dfd6b3d8fd04c708c47e739ff19b1e90a260"
+    },
+    "downloadedDigest": "sha256:754cf78990270dde6dc04a13a897dfd6b3d8fd04c708c47e739ff19b1e90a260",
+    "buildManifest": {
+      "product": "Requant Wallet Extension",
+      "version": "0.5.5",
+      "network": "testnet",
+      "platforms": [
+        "Chrome",
+        "Edge",
+        "Brave"
+      ],
+      "sourceCommit": "380d497b96e6d91d7592f547e81bed71543629f8",
+      "sha256": "5a6b360647610bea2fbb9c1582a948e3ffb82aa1dc4850973cdb0592845b0407",
+      "manifestVersion": 3
+    },
+    "files": [
+      {
+        "path": "Requant-Wallet-Extension_0.5.5_chromium-testnet.zip",
+        "bytes": 1897650,
+        "sha256": "5a6b360647610bea2fbb9c1582a948e3ffb82aa1dc4850973cdb0592845b0407"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "bytes": 118,
+        "sha256": "68cf0c7b96540e0a3116af30cbc46f054df77e7904eeaeda585eebff5137761c"
+      },
+      {
+        "path": "build-manifest.json",
+        "bytes": 316,
+        "sha256": "3d744864b01e9600d5218e8aa8815bb37502acb7cb68a963d1753fdee9f5849c"
+      }
+    ]
+  },
+  "packageSignatures": {
+    "android": {
+      "type": "Existing CI package signer; APK Signature Scheme v2",
+      "signers": 1,
+      "verification": "Passed in the successful Android CI job; see android-signature-verification.txt."
+    },
+    "macos": {
+      "type": "Ad-hoc package signature; APPLE_SIGNING_IDENTITY=- in the unchanged workflow",
+      "verification": "See macos-signature-verification.txt; package inspection does not launch or install the application."
+    },
+    "windowsLinuxWebExtension": {
+      "type": "CI build artifacts; no new updater or publisher signing was performed in this work."
+    },
+    "updater": {
+      "created": false,
+      "trustChanged": false,
+      "keySearched": false,
+      "keyGenerated": false
+    }
+  },
+  "macosPackageInspection": {
+    "launched": false,
+    "installed": false,
+    "identifier": "network.requant.wallet",
+    "version": "0.5.5",
+    "checks": [
+      {
+        "command": [
+          "/usr/bin/codesign",
+          "--display",
+          "--verbose=4",
+          "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app"
+        ],
+        "exitCode": 0,
+        "output": "Executable=/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app\nIdentifier=network.requant.wallet\nFormat=app bundle with Mach-O universal (x86_64 arm64)\nCodeDirectory v=20500 size=39639 flags=0x10002(adhoc,runtime) hashes=1232+3 location=embedded\nVersionPlatform=1\nVersionMin=720896\nVersionSDK=1705216\nHash type=sha256 size=32\nCandidateCDHash sha256=c04660ae5e842d69547d16e92b6a247f323c2e0e\nCandidateCDHashFull sha256=c04660ae5e842d69547d16e92b6a247f323c2e0e373ef32f21ad00eed4b83576\nHash choices=sha256\nCMSDigest=c04660ae5e842d69547d16e92b6a247f323c2e0e373ef32f21ad00eed4b83576\nCMSDigestType=2\nExecutable Segment base=0\nExecutable Segment limit=13516800\nExecutable Segment flags=0x1\nPage size=16384\nCDHash=c04660ae5e842d69547d16e92b6a247f323c2e0e\nSignature=adhoc\nInfo.plist entries=15\nTeamIdentifier=not set\nRuntime Version=26.5.0\nSealed Resources version=2 rules=13 files=1\nInternal requirements count=0 size=12\n"
+      },
+      {
+        "command": [
+          "/usr/bin/codesign",
+          "--verify",
+          "--deep",
+          "--strict",
+          "--verbose=2",
+          "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app"
+        ],
+        "exitCode": 0,
+        "output": "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app: valid on disk\n/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app: satisfies its Designated Requirement\n"
+      },
+      {
+        "command": [
+          "/usr/bin/lipo",
+          "-info",
+          "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app"
+        ],
+        "exitCode": 0,
+        "output": "Architectures in the fat file: /private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app are: x86_64 arm64 \n"
+      }
+    ]
+  },
+  "androidPackageMetadata": {
+    "package": "network.requant.wallet",
+    "versionName": "0.5.5",
+    "versionCode": 5005,
+    "verified": true,
+    "metadata": "package: name='network.requant.wallet' versionCode='5005' versionName='0.5.5' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'"
+  },
+  "macosJobRetry": {
+    "repository": "requant-network/requant-wallet",
+    "runId": 52595162412,
+    "sourceCommit": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+    "originalJobId": 162746519092,
+    "retryRequestedAt": "2026-12-29T19:37:02.973752+00:00",
+    "retryCount": 1,
+    "scope": "Only the cancelled macOS job; successful jobs retained.",
+    "reason": "Hosted runner could not acquire the macOS job after multiple attempts; macOS arm64 capacity constraint notice.",
+    "sourceChanged": false,
+    "runnerLabelsChanged": false,
+    "billingOrQuotaChanged": false
+  },
+  "walletBuildAttempt": {
+    "id": 52595162412,
+    "head_sha": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 2,
+    "created_at": "2026-12-29T19:20:11Z",
+    "updated_at": "2026-12-29T19:53:38Z",
+    "html_url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412"
+  },
+  "limitations": [
+    "Topic PR approval by an eligible other account and protected-main integration remain required.",
+    "The existing updater private key is unavailable; no updater/release signing or feed publication occurred.",
+    "Native installation, update and rollback acceptance are not established by these CI builds.",
+    "No user wallet, live payment, mainnet action, installed application change or RTX 5070 workload occurred.",
+    "This is scoped build/provenance validation, not an independent security audit or store publication.",
+    "CI artifact retention is finite; preserve downloaded archives and the inventories together."
+  ]
+}

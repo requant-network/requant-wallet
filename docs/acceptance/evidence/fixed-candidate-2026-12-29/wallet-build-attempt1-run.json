@@ -1,0 +1,695 @@
+{
+  "conclusion": "failure",
+  "createdAt": "2026-12-29T19:20:11Z",
+  "databaseId": 52595162412,
+  "event": "workflow_dispatch",
+  "headBranch": "codex/fixed-testnet-candidate-20261229",
+  "headSha": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+  "jobs": [
+    {
+      "completedAt": "2026-12-29T19:22:31Z",
+      "conclusion": "success",
+      "databaseId": 162746518642,
+      "name": "web",
+      "startedAt": "2026-12-29T19:20:15Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-29T19:20:17Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-29T19:20:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:19Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "startedAt": "2026-12-29T19:20:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:19Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 3,
+          "startedAt": "2026-12-29T19:20:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:27Z",
+          "conclusion": "success",
+          "name": "Run dtolnay/rust-toolchain@stable",
+          "number": 4,
+          "startedAt": "2026-12-29T19:20:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:32Z",
+          "conclusion": "success",
+          "name": "Run Swatinem/rust-cache@v2",
+          "number": 5,
+          "startedAt": "2026-12-29T19:20:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:33Z",
+          "conclusion": "success",
+          "name": "Run cargo install wasm-bindgen-cli --version 0.2.129 --locked",
+          "number": 6,
+          "startedAt": "2026-12-29T19:20:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:36Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 7,
+          "startedAt": "2026-12-29T19:20:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:58Z",
+          "conclusion": "success",
+          "name": "Run cargo test --locked -p requant-browser-core -p requant-wallet-portable",
+          "number": 8,
+          "startedAt": "2026-12-29T19:20:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:22:20Z",
+          "conclusion": "success",
+          "name": "Run npm run build:web",
+          "number": 9,
+          "startedAt": "2026-12-29T19:21:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:22:22Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 10,
+          "startedAt": "2026-12-29T19:22:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:22:28Z",
+          "conclusion": "success",
+          "name": "Post Run Swatinem/rust-cache@v2",
+          "number": 18,
+          "startedAt": "2026-12-29T19:22:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:22:28Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 19,
+          "startedAt": "2026-12-29T19:22:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:22:28Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7",
+          "number": 20,
+          "startedAt": "2026-12-29T19:22:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:22:28Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 21,
+          "startedAt": "2026-12-29T19:22:28Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412/job/162746518642"
+    },
+    {
+      "completedAt": "2026-12-29T19:21:48Z",
+      "conclusion": "success",
+      "databaseId": 162746519090,
+      "name": "checks",
+      "startedAt": "2026-12-29T19:20:15Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-29T19:20:17Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-29T19:20:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:18Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "startedAt": "2026-12-29T19:20:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:19Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 3,
+          "startedAt": "2026-12-29T19:20:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:28Z",
+          "conclusion": "success",
+          "name": "Run dtolnay/rust-toolchain@stable",
+          "number": 4,
+          "startedAt": "2026-12-29T19:20:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:33Z",
+          "conclusion": "success",
+          "name": "Run Swatinem/rust-cache@v2",
+          "number": 5,
+          "startedAt": "2026-12-29T19:20:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:37Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 6,
+          "startedAt": "2026-12-29T19:20:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:46Z",
+          "conclusion": "success",
+          "name": "Run npm run check",
+          "number": 7,
+          "startedAt": "2026-12-29T19:20:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:39Z",
+          "conclusion": "success",
+          "name": "Run cargo test --locked -p requant-wallet-core",
+          "number": 8,
+          "startedAt": "2026-12-29T19:20:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:45Z",
+          "conclusion": "success",
+          "name": "Post Run Swatinem/rust-cache@v2",
+          "number": 14,
+          "startedAt": "2026-12-29T19:21:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:46Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 15,
+          "startedAt": "2026-12-29T19:21:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:47Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7",
+          "number": 16,
+          "startedAt": "2026-12-29T19:21:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:47Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-29T19:21:47Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412/job/162746519090"
+    },
+    {
+      "completedAt": "2026-12-29T19:35:13Z",
+      "conclusion": "cancelled",
+      "databaseId": 162746519092,
+      "name": "desktop (macos-latest, universal-apple-darwin, app,dmg, macos-universal)",
+      "startedAt": "2026-12-29T19:20:13Z",
+      "status": "completed",
+      "steps": [],
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412/job/162746519092"
+    },
+    {
+      "completedAt": "2026-12-29T19:27:02Z",
+      "conclusion": "success",
+      "databaseId": 162746519215,
+      "name": "android",
+      "startedAt": "2026-12-29T19:20:14Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-29T19:20:17Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-29T19:20:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:18Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "startedAt": "2026-12-29T19:20:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:18Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 3,
+          "startedAt": "2026-12-29T19:20:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:18Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v6",
+          "number": 4,
+          "startedAt": "2026-12-29T19:20:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:27Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 5,
+          "startedAt": "2026-12-29T19:20:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:36Z",
+          "conclusion": "success",
+          "name": "Run dtolnay/rust-toolchain@stable",
+          "number": 6,
+          "startedAt": "2026-12-29T19:20:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:43Z",
+          "conclusion": "success",
+          "name": "Run Swatinem/rust-cache@v2",
+          "number": 7,
+          "startedAt": "2026-12-29T19:20:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:07Z",
+          "conclusion": "success",
+          "name": "Run sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'",
+          "number": 8,
+          "startedAt": "2026-12-29T19:20:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:09Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 9,
+          "startedAt": "2026-12-29T19:21:07Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:10Z",
+          "conclusion": "success",
+          "name": "Run npm run tauri -- android init --ci --skip-targets-install",
+          "number": 10,
+          "startedAt": "2026-12-29T19:21:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:10Z",
+          "conclusion": "success",
+          "name": "Run node scripts/prepare-android.mjs",
+          "number": 11,
+          "startedAt": "2026-12-29T19:21:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:26:50Z",
+          "conclusion": "success",
+          "name": "Run npm run tauri -- android build --ci --apk --target aarch64",
+          "number": 12,
+          "startedAt": "2026-12-29T19:21:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:26:51Z",
+          "conclusion": "success",
+          "name": "Verify APK signatures",
+          "number": 13,
+          "startedAt": "2026-12-29T19:26:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:26:52Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 14,
+          "startedAt": "2026-12-29T19:26:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:27:00Z",
+          "conclusion": "success",
+          "name": "Post Run Swatinem/rust-cache@v2",
+          "number": 25,
+          "startedAt": "2026-12-29T19:26:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:27:01Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v6",
+          "number": 26,
+          "startedAt": "2026-12-29T19:27:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:27:01Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 27,
+          "startedAt": "2026-12-29T19:27:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:27:01Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7",
+          "number": 28,
+          "startedAt": "2026-12-29T19:27:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:27:01Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-29T19:27:01Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412/job/162746519215"
+    },
+    {
+      "completedAt": "2026-12-29T19:28:41Z",
+      "conclusion": "success",
+      "databaseId": 162746519311,
+      "name": "desktop (ubuntu-24.04, x86_64-unknown-linux-gnu, appimage,deb, linux-x64)",
+      "startedAt": "2026-12-29T19:20:15Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-29T19:20:17Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-29T19:20:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:18Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "startedAt": "2026-12-29T19:20:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:18Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 3,
+          "startedAt": "2026-12-29T19:20:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:25Z",
+          "conclusion": "success",
+          "name": "Run dtolnay/rust-toolchain@stable",
+          "number": 4,
+          "startedAt": "2026-12-29T19:20:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:25Z",
+          "conclusion": "skipped",
+          "name": "Run rustup target add aarch64-apple-darwin x86_64-apple-darwin",
+          "number": 5,
+          "startedAt": "2026-12-29T19:20:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:21Z",
+          "conclusion": "success",
+          "name": "Run sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev patchelf libfuse2",
+          "number": 6,
+          "startedAt": "2026-12-29T19:20:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:55Z",
+          "conclusion": "success",
+          "name": "Run Swatinem/rust-cache@v2",
+          "number": 7,
+          "startedAt": "2026-12-29T19:21:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:57Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 8,
+          "startedAt": "2026-12-29T19:21:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:23:40Z",
+          "conclusion": "success",
+          "name": "Run cargo test --locked -p requant-wallet-app --lib",
+          "number": 9,
+          "startedAt": "2026-12-29T19:21:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:28:23Z",
+          "conclusion": "success",
+          "name": "Run npm run tauri -- build --ci --config src-tauri/tauri.ci.conf.json --target x86_64-unknown-linux-gnu --bundles appimage,deb",
+          "number": 10,
+          "startedAt": "2026-12-29T19:23:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:28:23Z",
+          "conclusion": "skipped",
+          "name": "Run tar -czf target/universal-apple-darwin/release/bundle/macos/Requant-Wallet.app.tar.gz -C target/universal-apple-darwin/release/bundle/macos 'Requant Wallet.app'",
+          "number": 11,
+          "startedAt": "2026-12-29T19:28:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:28:26Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 12,
+          "startedAt": "2026-12-29T19:28:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:28:39Z",
+          "conclusion": "success",
+          "name": "Post Run Swatinem/rust-cache@v2",
+          "number": 22,
+          "startedAt": "2026-12-29T19:28:26Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:28:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 23,
+          "startedAt": "2026-12-29T19:28:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:28:40Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7",
+          "number": 24,
+          "startedAt": "2026-12-29T19:28:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:28:40Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 25,
+          "startedAt": "2026-12-29T19:28:40Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412/job/162746519311"
+    },
+    {
+      "completedAt": "2026-12-29T19:30:00Z",
+      "conclusion": "success",
+      "databaseId": 162746519330,
+      "name": "desktop (windows-latest, x86_64-pc-windows-msvc, nsis, windows-x64)",
+      "startedAt": "2026-12-29T19:20:14Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-29T19:20:17Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-29T19:20:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:22Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7",
+          "number": 2,
+          "startedAt": "2026-12-29T19:20:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:27Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 3,
+          "startedAt": "2026-12-29T19:20:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:39Z",
+          "conclusion": "success",
+          "name": "Run dtolnay/rust-toolchain@stable",
+          "number": 4,
+          "startedAt": "2026-12-29T19:20:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:39Z",
+          "conclusion": "skipped",
+          "name": "Run rustup target add aarch64-apple-darwin x86_64-apple-darwin",
+          "number": 5,
+          "startedAt": "2026-12-29T19:20:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:20:39Z",
+          "conclusion": "skipped",
+          "name": "Run sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev patchelf libfuse2",
+          "number": 6,
+          "startedAt": "2026-12-29T19:20:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:02Z",
+          "conclusion": "success",
+          "name": "Run Swatinem/rust-cache@v2",
+          "number": 7,
+          "startedAt": "2026-12-29T19:20:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:13Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 8,
+          "startedAt": "2026-12-29T19:21:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:21:13Z",
+          "conclusion": "skipped",
+          "name": "Run cargo test --locked -p requant-wallet-app --lib",
+          "number": 9,
+          "startedAt": "2026-12-29T19:21:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:29:23Z",
+          "conclusion": "success",
+          "name": "Run npm run tauri -- build --ci --config src-tauri/tauri.ci.conf.json --target x86_64-pc-windows-msvc --bundles nsis",
+          "number": 10,
+          "startedAt": "2026-12-29T19:21:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:29:23Z",
+          "conclusion": "skipped",
+          "name": "Run tar -czf target/universal-apple-darwin/release/bundle/macos/Requant-Wallet.app.tar.gz -C target/universal-apple-darwin/release/bundle/macos 'Requant Wallet.app'",
+          "number": 11,
+          "startedAt": "2026-12-29T19:29:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:29:24Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 12,
+          "startedAt": "2026-12-29T19:29:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:29:54Z",
+          "conclusion": "success",
+          "name": "Post Run Swatinem/rust-cache@v2",
+          "number": 22,
+          "startedAt": "2026-12-29T19:29:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:29:56Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 23,
+          "startedAt": "2026-12-29T19:29:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:29:58Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7",
+          "number": 24,
+          "startedAt": "2026-12-29T19:29:56Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-29T19:29:58Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 25,
+          "startedAt": "2026-12-29T19:29:58Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412/job/162746519330"
+    }
+  ],
+  "status": "completed",
+  "updatedAt": "2026-12-29T19:35:14Z",
+  "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412",
+  "workflowName": "Testnet wallet builds"
+}

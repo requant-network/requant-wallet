@@ -1,0 +1,35 @@
+$ /usr/bin/codesign --display --verbose=4 /private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app
+Executable=/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app
+Identifier=network.requant.wallet
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=39639 flags=0x10002(adhoc,runtime) hashes=1232+3 location=embedded
+VersionPlatform=1
+VersionMin=720896
+VersionSDK=1705216
+Hash type=sha256 size=32
+CandidateCDHash sha256=c04660ae5e842d69547d16e92b6a247f323c2e0e
+CandidateCDHashFull sha256=c04660ae5e842d69547d16e92b6a247f323c2e0e373ef32f21ad00eed4b83576
+Hash choices=sha256
+CMSDigest=c04660ae5e842d69547d16e92b6a247f323c2e0e373ef32f21ad00eed4b83576
+CMSDigestType=2
+Executable Segment base=0
+Executable Segment limit=13516800
+Executable Segment flags=0x1
+Page size=16384
+CDHash=c04660ae5e842d69547d16e92b6a247f323c2e0e
+Signature=adhoc
+Info.plist entries=15
+TeamIdentifier=not set
+Runtime Version=26.5.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=0 size=12
+Exit: 0
+
+$ /usr/bin/codesign --verify --deep --strict --verbose=2 /private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app
+/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app: valid on disk
+/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app: satisfies its Designated Requirement
+Exit: 0
+
+$ /usr/bin/lipo -info /private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app
+Architectures in the fat file: /private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app are: x86_64 arm64
+Exit: 0

@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "product": "Requant Wallet",
+  "repository": "requant-network/requant-wallet",
+  "network": "testnet",
+  "version": "0.5.5",
+  "sourceCommit": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 52595162412,
+    "event": "workflow_dispatch",
+    "headSha": "926f561508cb01b94d1d1397e7fe232c1afc19c0",
+    "status": "completed",
+    "url": "https://github.com/requant-network/requant-wallet/actions/runs/52595162412"
+  },
+  "artifacts": [
+    {
+      "id": 18176123106,
+      "name": "requant-wallet-windows-x64",
+      "size_in_bytes": 5665130,
+      "digest": "sha256:422ba6f0df0cbf129f22f89b8801616c97e25365895709d319870099b0a7da9c",
+      "downloadedDigest": "sha256:422ba6f0df0cbf129f22f89b8801616c97e25365895709d319870099b0a7da9c"
+    },
+    {
+      "id": 18178099262,
+      "name": "requant-wallet-macos-universal",
+      "size_in_bytes": 27116615,
+      "digest": "sha256:2d0902828f0e895233eb4ab5f272ac9dea469984f3c325fc40c6b1394d096c8e",
+      "downloadedDigest": "sha256:2d0902828f0e895233eb4ab5f272ac9dea469984f3c325fc40c6b1394d096c8e"
+    },
+    {
+      "id": 18176139545,
+      "name": "requant-wallet-linux-x64",
+      "size_in_bytes": 94788578,
+      "digest": "sha256:0ccf237a8045aa347946deab802cd4ac462e0aa02edc8f959c4c197d4081950e",
+      "downloadedDigest": "sha256:0ccf237a8045aa347946deab802cd4ac462e0aa02edc8f959c4c197d4081950e"
+    },
+    {
+      "id": 18176402254,
+      "name": "requant-wallet-android-arm64",
+      "size_in_bytes": 7003888,
+      "digest": "sha256:256a02b237e1780743b24e88ffa69bde62bb7952bb3a50d3a1df42e7ba7d7563",
+      "downloadedDigest": "sha256:256a02b237e1780743b24e88ffa69bde62bb7952bb3a50d3a1df42e7ba7d7563"
+    },
+    {
+      "id": 18176996142,
+      "name": "requant-web-wallet",
+      "size_in_bytes": 1293141,
+      "digest": "sha256:163710e4c5d3299205de4165a51184af631015c6c8f15ba53318f67f4ef83e40",
+      "downloadedDigest": "sha256:163710e4c5d3299205de4165a51184af631015c6c8f15ba53318f67f4ef83e40"
+    }
+  ],
+  "files": [
+    {
+      "path": "requant-wallet-android-arm64/universal/release/app-universal-release.apk",
+      "bytes": 19774340,
+      "sha256": "b3d420774d81067f13a696ff1a3c2628d4e8c3efa62789b38b17fef6422855dc"
+    },
+    {
+      "path": "requant-wallet-android-arm64/universal/release/app-universal-release.apk.metadata.txt",
+      "bytes": 192,
+      "sha256": "ff5e754846307718f79c558a1eda2ca4d28e42c45226018a693ba15f456fab99"
+    },
+    {
+      "path": "requant-wallet-linux-x64/x86_64-unknown-linux-gnu/release/bundle/appimage/Requant Wallet_0.5.5_amd64.AppImage",
+      "bytes": 86751736,
+      "sha256": "b70454e2cf095213c5a1b720d73109a7d37378ed8e297f545a9687f278637c21"
+    },
+    {
+      "path": "requant-wallet-linux-x64/x86_64-unknown-linux-gnu/release/bundle/deb/Requant Wallet_0.5.5_amd64.deb",
+      "bytes": 8703188,
+      "sha256": "8f7402efac24bd620917ba11478145085bd17445de016bbbcdafb398ec3bd9ab"
+    },
+    {
+      "path": "requant-wallet-macos-universal/universal-apple-darwin/release/bundle/dmg/Requant Wallet_0.5.5_universal.dmg",
+      "bytes": 13607605,
+      "sha256": "f4d87cfda6df1f266ac6208f6ebd2d4b2a6b2758756b1606644015097741a180"
+    },
+    {
+      "path": "requant-wallet-macos-universal/universal-apple-darwin/release/bundle/macos/Requant-Wallet.app.tar.gz",
+      "bytes": 13619518,
+      "sha256": "5d5697af494328adf3c8a8b061e255baf0918cad922a5892c7959b741893eaf2"
+    },
+    {
+      "path": "requant-wallet-windows-x64/x86_64-pc-windows-msvc/release/bundle/nsis/Requant Wallet_0.5.5_x64-setup.exe",
+      "bytes": 5682462,
+      "sha256": "3e45a056f552279337c8e8bcb1cc4a0106611d401465224150b436b8bd70d301"
+    },
+    {
+      "path": "requant-web-wallet/assets/core.worker-t6VU3v7A.js",
+      "bytes": 6052,
+      "sha256": "c16ad7ff85046bb1c50bbbe8552645d048e6a5f7d01dcc0ebdbf26367e08280d"
+    },
+    {
+      "path": "requant-web-wallet/assets/ibm-plex-sans-400-BTB9ndPq.ttf",
+      "bytes": 205252,
+      "sha256": "6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16"
+    },
+    {
+      "path": "requant-web-wallet/assets/ibm-plex-sans-500-DPg3uh6f.ttf",
+      "bytes": 205292,
+      "sha256": "6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742"
+    },
+    {
+      "path": "requant-web-wallet/assets/ibm-plex-sans-700-Dp8tcVxm.ttf",
+      "bytes": 205220,
+      "sha256": "e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100"
+    },
+    {
+      "path": "requant-web-wallet/assets/native-platform-DUTk5-17.js",
+      "bytes": 12186,
+      "sha256": "e0f55e7feb2a299f4a951fa13e87c6e5f88f02199a611a61befde5386912c3bb"
+    },
+    {
+      "path": "requant-web-wallet/assets/requant_browser_core_bg-Bmtm6VFo.wasm",
+      "bytes": 1514222,
+      "sha256": "2b31ea56c19af5147ce91721f0e8a72cc85417c92899fa27596d7f73246914d7"
+    },
+    {
+      "path": "requant-web-wallet/assets/update-policy-DO7b6itR.js",
+      "bytes": 8706,
+      "sha256": "a7f0b16b8faa24b047b393d9ecdd1a3f580931f695ef9dc7ddbab0d86d30471a"
+    },
+    {
+      "path": "requant-web-wallet/assets/wallet-BG4UTFuO.css",
+      "bytes": 22749,
+      "sha256": "24e92ed696922f258343c53f4ec9628f96999bfae69b4f205e5be93d0eb8725a"
+    },
+    {
+      "path": "requant-web-wallet/assets/wallet-gROAgSTM.js",
+      "bytes": 341629,
+      "sha256": "8b75eaf1f718f246f833702b15a702279eb56e26ff28d243d70db8d4c2c076bb"
+    },
+    {
+      "path": "requant-web-wallet/fonts/ibm-plex-sans-400.ttf",
+      "bytes": 205252,
+      "sha256": "6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16"
+    },
+    {
+      "path": "requant-web-wallet/fonts/ibm-plex-sans-500.ttf",
+      "bytes": 205292,
+      "sha256": "6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742"
+    },
+    {
+      "path": "requant-web-wallet/fonts/ibm-plex-sans-700.ttf",
+      "bytes": 205220,
+      "sha256": "e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100"
+    },
+    {
+      "path": "requant-web-wallet/fonts/LICENSE.txt",
+      "bytes": 4363,
+      "sha256": "37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d"
+    },
+    {
+      "path": "requant-web-wallet/index.html",
+      "bytes": 794,
+      "sha256": "2c4c26a017ed23ea5cc1600372c67149a1368e66f9a7835f489dcd1259bed70f"
+    },
+    {
+      "path": "requant-web-wallet/requant-mark.svg",
+      "bytes": 208,
+      "sha256": "91b50dfe8d3897c14dfe3aa5c6a7467220ea5789f3d4b6160fb32edb4ccd7d2d"
+    },
+    {
+      "path": "requant-web-wallet/sw-telegram.js",
+      "bytes": 752,
+      "sha256": "545a4496d516546eb46ee3bf54ca7546347c48dd1d12271f131b9989e5a3998f"
+    },
+    {
+      "path": "requant-web-wallet/sw.js",
+      "bytes": 3377,
+      "sha256": "e290a4efe41e0fdc2f74504d36099451222207e1bec5d8b1dd39d6902eabfe90"
+    },
+    {
+      "path": "requant-web-wallet/version.json",
+      "bytes": 50,
+      "sha256": "b38d75043983da2eabb16ce58f1fa3f84f05e0f6155e40e6e1eaf48abb9ba89a"
+    }
+  ]
+}

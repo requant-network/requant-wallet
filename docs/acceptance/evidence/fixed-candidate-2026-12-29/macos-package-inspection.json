@@ -1,0 +1,39 @@
+{
+  "launched": false,
+  "installed": false,
+  "identifier": "network.requant.wallet",
+  "version": "0.5.5",
+  "checks": [
+    {
+      "command": [
+        "/usr/bin/codesign",
+        "--display",
+        "--verbose=4",
+        "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app"
+      ],
+      "exitCode": 0,
+      "output": "Executable=/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app\nIdentifier=network.requant.wallet\nFormat=app bundle with Mach-O universal (x86_64 arm64)\nCodeDirectory v=20500 size=39639 flags=0x10002(adhoc,runtime) hashes=1232+3 location=embedded\nVersionPlatform=1\nVersionMin=720896\nVersionSDK=1705216\nHash type=sha256 size=32\nCandidateCDHash sha256=c04660ae5e842d69547d16e92b6a247f323c2e0e\nCandidateCDHashFull sha256=c04660ae5e842d69547d16e92b6a247f323c2e0e373ef32f21ad00eed4b83576\nHash choices=sha256\nCMSDigest=c04660ae5e842d69547d16e92b6a247f323c2e0e373ef32f21ad00eed4b83576\nCMSDigestType=2\nExecutable Segment base=0\nExecutable Segment limit=13516800\nExecutable Segment flags=0x1\nPage size=16384\nCDHash=c04660ae5e842d69547d16e92b6a247f323c2e0e\nSignature=adhoc\nInfo.plist entries=15\nTeamIdentifier=not set\nRuntime Version=26.5.0\nSealed Resources version=2 rules=13 files=1\nInternal requirements count=0 size=12\n"
+    },
+    {
+      "command": [
+        "/usr/bin/codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "--verbose=2",
+        "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app"
+      ],
+      "exitCode": 0,
+      "output": "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app: valid on disk\n/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app: satisfies its Designated Requirement\n"
+    },
+    {
+      "command": [
+        "/usr/bin/lipo",
+        "-info",
+        "/private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app"
+      ],
+      "exitCode": 0,
+      "output": "Architectures in the fat file: /private/tmp/requant-fixed-candidate-20261229/macos-package-inspection/Requant Wallet.app/Contents/MacOS/requant-wallet-app are: x86_64 arm64 \n"
+    }
+  ]
+}
