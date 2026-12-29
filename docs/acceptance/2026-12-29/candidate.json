@@ -1,0 +1,58 @@
+{
+  "wallet_candidate_sha": "60798d11bbd46ee4925fb5da26f7338a8853395a",
+  "wallet_main_base": "9a518ba6c8370580b811b34fac3df1e3b9a0c48c",
+  "input_pull_requests": {
+    "17": "11c4b5c8aac8e33509723fd5b0adb06398a8621f",
+    "18": "fe009254b56194f21968e94de5a483530174d1f5"
+  },
+  "candidate_branch": "codex/wallet-combined-candidate-20261229",
+  "build_run_id": 52571785196,
+  "build_run_url": "https://github.com/requant-network/requant-wallet/actions/runs/52571785196",
+  "build_status": "completed",
+  "mode": "testnet candidate; not published",
+  "separate_agent_review": "no blocking findings within PR17/18 scope; eligible GitHub approval still required",
+  "remaining_gates": [
+    "eligible GitHub approval and merge of PR17/18/19",
+    "native confirmed testnet outgoing transfer",
+    "existing updater signing key",
+    "final signed-installer installation/update/recovery acceptance",
+    "broader launch-plan review and mainnet decisions"
+  ],
+  "rtx5070": "explicitly excluded",
+  "native_mac_smoke": {
+    "source": "60798d11bbd46ee4925fb5da26f7338a8853395a",
+    "restored_test_backup": true,
+    "exact_invalid_address_error": true,
+    "isolated_bundle_id": "network.requant.wallet.acceptance20261229",
+    "outbox_count": 0,
+    "signed_distributable_qualified": false
+  },
+  "public_c2": {
+    "height": 43318,
+    "funding_confirmations": 0,
+    "status": "blocked; no duplicate funding or outgoing transaction"
+  },
+  "build_conclusion": "success",
+  "build_attempt": 2,
+  "browser_e2e_run_id": 52574724338,
+  "browser_e2e_conclusion": "success",
+  "browser_checks": {
+    "rust_tests": 77,
+    "node_tests": 39,
+    "playwright_tests": 6
+  },
+  "release_tooling": {
+    "pr": 19,
+    "source": "1a5236de5bcfc40b0e3b936eba9e15a448c1dd2e",
+    "focused_tests_passed": 7,
+    "ci_run_id": 52574095103,
+    "ci_conclusion": "success",
+    "scoped_separate_agent_review": "no remaining blocking findings"
+  },
+  "artifact_inventory": {
+    "path": "artifacts/wallet-build-manifest.json",
+    "sha256": "48ff8452019cbcd2c6049909123c83cfe1d80d09d1098925f067ee7ae366017d",
+    "archives_verified": 5,
+    "files_recorded": 25
+  }
+}
